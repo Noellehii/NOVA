@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#080d12">
+  <meta name="description" content="NOVA — Your personal AI workspace">
+
+  <title>NOVA — AI Workspace</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+      <div class="brand">
+        <div class="brand-mark">N</div>
+        <div class="brand-name">NOVA</div>
+      </div>
+
+      <button class="new-chat" id="newChatBtn">
+        <span>＋</span>
+        New conversation
+      </button>
+
+      <nav class="navigation">
+        <div class="nav-label">WORKSPACE</div>
+
+        <button class="nav-item active" data-view="chat">
+          <span>◈</span>
+          AI Workspace
+        </button>
+
+        <button class="nav-item" data-view="projects">
+          <span>▣</span>
+          Projects
+        </button>
+
+        <button class="nav-item" data-view="files">
+          <span>▤</span>
+          Files
+        </button>
+
+        <button class="nav-item" data-view="research">
+          <span>⌕</span>
+          Research
+        </button>
+
+        <button class="nav-item" data-view="code">
+          <span>⌘</span>
+          Code Studio
+        </button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="system-status">
+          <span class="status-dot"></span>
+          <span>NOVA systems ready</span>
+        </div>
+
+        <button class="nav-item" data-view="settings">
+          <span>⚙</span>
+          Settings
+        </button>
+
+        <div class="profile">
+          <div class="profile-avatar">P</div>
+          <div class="profile-info">
+            <div class="profile-name">Paresh</div>
+            <div class="profile-subtitle">Personal workspace</div>
+          </div>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- Main workspace -->
+    <main class="main">
+
+      <header class="topbar">
+        <button class="menu-button" id="menuBtn" aria-label="Toggle sidebar">
+          ☰
+        </button>
+
+        <div class="workspace-title">
+          <span class="title-indicator"></span>
+          <span>AI Workspace</span>
+        </div>
+
+        <div class="topbar-actions">
+          <button class="icon-button" title="Search conversations">
+            ⌕
+          </button>
+
+          <button class="model-button" id="modelBtn">
+            NOVA AI
+            <span>⌄</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Welcome screen -->
+      <section class="welcome" id="welcome">
+
+        <div class="nova-symbol">
+          <div class="symbol-core">N</div>
+        </div>
+
+        <div class="welcome-label">PERSONAL INTELLIGENCE</div>
+
+        <h1>
+          What are we<br>
+          <span>working on today?</span>
+        </h1>
+
+        <p class="welcome-description">
+          Think clearly. Build boldly. Move forward.
+        </p>
+
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Help me research a topic">
+            <span>⌕</span>
+            Research something
+          </button>
+
+          <button class="suggestion" data-prompt="Help me build a project">
+            <span>⌘</span>
+            Build a project
+          </button>
+
+          <button class="suggestion" data-prompt="Help me understand a concept">
+            <span>◇</span>
+            Learn something
+          </button>
+
+          <button class="suggestion" data-prompt="Let's organize my tasks">
+            <span>▤</span>
+            Organize my work
+          </button>
+        </div>
+
+      </section>
+
+      <!-- Conversation area -->
+      <section class="conversation" id="conversation">
+      </section>
+
+      <!-- Message composer -->
+      <footer class="composer-area">
+
+        <form class="composer" id="chatForm">
+
+          <textarea
+            id="messageInput"
+            placeholder="Message NOVA..."
+            rows="1"
+            aria-label="Message NOVA"
+          ></textarea>
+
+          <div class="composer-bottom">
+
+            <div class="composer-tools">
+              <button type="button" class="tool-button" title="Attach file">
+                ＋
+              </button>
+
+              <button type="button" class="tool-button" title="Voice input">
+                ◉
+              </button>
+
+              <span class="composer-hint">AI workspace</span>
+            </div>
+
+            <button type="submit" class="send-button" id="sendBtn">
+              ↑
+            </button>
+
+          </div>
+
+        </form>
+
+        <p class="disclaimer">
+          NOVA can make mistakes. Verify important information.
+        </p>
+
+      </footer>
+
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
